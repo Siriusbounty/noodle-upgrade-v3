@@ -10,7 +10,7 @@ One sentence describing the single best real-world upgrade to turn a packet of i
 
 ## The line
 
-> Bloom the seasoning sachet in smoking-hot oil for thirty seconds before the water hits, and flat salty broth turns into a glossy, fragrant sauce that coats every strand.
+> Bloom the seasoning sachet in smoking-hot oil for five seconds before the water hits, and flat salty broth turns into a glossy, fragrant sauce that coats every strand.
 
 ## Why this angle
 
