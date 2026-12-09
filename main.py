@@ -13,7 +13,7 @@ enough to picture (sizzle, gloss, fragrance).
 import sys
 
 ENTRY = (
-    "Bloom the seasoning sachet in smoking-hot oil for thirty seconds "
+    "Bloom the seasoning sachet in smoking-hot oil for five seconds "
     "before the water hits, and flat salty broth turns into a glossy, "
     "fragrant sauce that coats every strand."
 )
